@@ -1,0 +1,97 @@
+# Debug-Control
+
+## Overview
+
+Debug-Control is a prompt engineering project that focuses on improving the accuracy and reliability of AI-generated responses. Through a series of practical exercises, the project demonstrates techniques for preventing hallucinations, restricting responses to provided information, and designing prompts that produce verifiable, context-aware outputs.
+
+---
+
+## Objectives
+
+- Understand why AI models sometimes generate incorrect information.
+- Learn how prompt wording influences response quality.
+- Reduce hallucinations through better prompt design.
+- Restrict AI responses to specific source material.
+- Practice writing reliable and verifiable prompts.
+
+---
+
+## Project Structure
+
+```
+debug-control/
+│
+├── ex0.md   # Environment setup and introductory example
+├── ex1.md   # Identifying and correcting misleading prompts
+├── ex2.md   # Source-constrained prompting
+├── ex3.md   # Using delimiters to restrict AI responses
+```
+
+---
+
+## Features
+
+- Prompt debugging exercises
+- Hallucination prevention techniques
+- Source-constrained prompting
+- Delimiter-based context control
+- Practical prompt engineering examples
+
+---
+
+## Learning Outcomes
+
+By completing this project, you will learn how to:
+
+- Write prompts that minimize fabricated information.
+- Constrain AI responses to trusted sources.
+- Improve prompt clarity and precision.
+- Design prompts that produce accurate, context-aware outputs.
+- Evaluate and refine prompts for better AI performance.
+
+---
+
+## Exercises
+
+### Exercise 0
+Introduction and environment setup.
+
+### Exercise 1
+Identify prompts that encourage fabricated or misleading responses and rewrite them for greater accuracy.
+
+### Exercise 2
+Learn how to force AI responses to rely only on provided source material.
+
+### Exercise 3
+Use delimiters and context boundaries to restrict AI responses to a specific block of text.
+
+---
+
+## Requirements
+
+- Markdown editor or viewer
+- Basic understanding of AI and prompt engineering
+- Any AI language model (optional for experimentation)
+
+---
+
+## Skills Demonstrated
+
+- Prompt Engineering
+- AI Response Validation
+- Hallucination Mitigation
+- Context Control
+- Source-Constrained Prompting
+- Technical Documentation
+
+---
+
+## Purpose
+
+This project provides a practical introduction to prompt engineering techniques that improve the trustworthiness and consistency of AI-generated responses. It is intended for beginners who want to learn how prompt design can significantly enhance the quality and reliability of interactions with AI systems.
+
+---
+
+## Author
+
+Created as part of a learning journey in Artificial Intelligence and Prompt Engineering.
